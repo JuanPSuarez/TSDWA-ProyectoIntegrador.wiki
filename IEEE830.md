@@ -33,14 +33,14 @@ Información de contacto | @gmail.com
 Nombre | Jorgelina Sap 
 -- | --
 Rol | Agile Team
-Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Móviles
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
 Información de contacto | @gmail.com
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d8df5af5-7fff-2960-9ba1-ae9de64c3e95"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Nombre | Zapata, Mónica Valeria.
+Nombre | Monica Valeria Zapata 
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
@@ -56,4 +56,55 @@ Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales
 Responsabilidad | front end y back end
 Información de contacto | @gmail.com
+
+Nombre | Leandro Santiago 
+-- | --
+Rol | Agile Team
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
+Responsabilidad | front end
+Información de contacto | @gmail.com
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Nombre | Luciana Pucheta 
+-- | --
+Rol | Agile Team
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
+Responsabilidad | front end
+Información de contacto | @gmail.com
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Nombre | Axel Hack 
+-- | --
+Rol | Agile Team
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
+Responsabilidad | front end
+Información de contacto | @gmail.com
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Nombre | Angel Villarreal 
+-- | --
+Rol | Agile Team
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
+Responsabilidad | front end
+Información de contacto | @gmail.com
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Nombre | Cristian 
+-- | --
+Rol | Agile Team
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
+Responsabilidad | front end
+Información de contacto | @gmail.com
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
 

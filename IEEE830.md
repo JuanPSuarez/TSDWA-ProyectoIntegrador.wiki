@@ -24,8 +24,9 @@ Nombre | Celeste Trujillo
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales
 Responsabilidad | front end.
-Información de contacto | @gmail.com
-
+Información de contacto | <html>
+ celespam@yahoo.com.ar
+--
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-abb367d5-7fff-1120-5a42-9c17eb2c5672"><div dir="ltr" style="margin-left:0pt;" align="left">

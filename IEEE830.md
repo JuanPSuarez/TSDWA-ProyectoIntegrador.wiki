@@ -128,3 +128,20 @@ Información de contacto | crangelvillarrealbarroso@gmail.com
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+## 1 - 4 Definiciones, acrónimos y abreviaturas
+- ISBN: International Standard Book Number (Número Internacional Normalizado del Libro)
+- E-commerce: Electronic Commerce (Comercio Electrónico)
+- SSL: Secure Sockets Layer (Capa de Conexión Segura)
+- FAQ: Frequently Asked Questions (Preguntas Frecuentes)
+- API: Application Programming Interface (Interfaz de Programación de Aplicaciones)
+- UI: User Interface (Interfaz de Usuario)
+- UX: User Experience (Experiencia de Usuario)
+- CMS: Content Management System (Sistema de Gestión de Contenidos)
+- U: Usuario, persona que usará el sistema para gestionar procesos 
+- SIS-I: Sistema de Información Web para la Gestión de Procesos Administrativos y Académicos 
+- ERS: Especificación de Requisitos Software
+- RF: Requerimiento Funcional
+- RNF: Requirimiento No funcional 
+- FTP : Protocolo de Transferencia de Archivos
+	
+

@@ -144,4 +144,33 @@ Información de contacto | crangelvillarrealbarroso@gmail.com
 - RNF: Requirimiento No funcional 
 - FTP : Protocolo de Transferencia de Archivos
 	
-## 1- 5 
+## 1- 5 Referencias
+Búsqueda y filtrado: Proporciona opciones de búsqueda avanzada que permitan a los usuarios buscar libros por título, autor, género, tema, palabras clave, etc. Además, ofrecer filtros de búsqueda como rango de precios, formato (eBook, audiolibro, libro físico), idioma y más.
+
+Categorías y géneros: Organiza los libros en diferentes categorías y géneros (ficción, no ficción, literatura clásica, ciencia ficción, romance, misterio, autoayuda, historia, etc.). Esto ayudará a los usuarios a explorar libros que les interesen.
+
+Páginas de autor y editoriales: Proporciona información sobre los autores de los libros, incluyendo biografías, obras anteriores y enlaces a otros libros que hayan escrito. También puedes destacar editoriales populares y permitir a los usuarios explorar libros de una editorial específica.
+
+Reseñas y calificaciones: Incluye reseñas y calificaciones de usuarios para cada libro. Las opiniones de otros lectores pueden influir en las decisiones de compra de los usuarios.
+
+Recomendaciones personalizadas: Utiliza algoritmos de recomendación para sugerir libros similares basados en las compras anteriores del usuario y en sus preferencias de lectura.
+
+Páginas de detalles del libro: Cada libro debe tener su propia página de detalles que incluya sinopsis, extractos, información sobre el autor, datos de publicación, formato disponible, precio, etc.
+
+Carrito de compras: Permite a los usuarios agregar libros a un carrito de compras virtual y gestionar sus compras antes de finalizar el proceso de pago.
+
+Proceso de compra seguro: Asegúrate de contar con un sistema de pago seguro y confiable para que los usuarios puedan realizar sus compras con confianza.
+
+Opciones de envío y entrega: Proporciona opciones claras sobre los métodos de envío y tiempos de entrega, así como información sobre costos de envío si corresponde.
+
+Atención al cliente: Incluye información de contacto, como un formulario de contacto o chat en vivo, para que los usuarios puedan hacer preguntas o resolver problemas relacionados con su experiencia de compra.
+
+Preguntas frecuentes (FAQ): Ofrece una sección de preguntas frecuentes donde los usuarios pueden encontrar respuestas a consultas comunes sobre el proceso de compra, envío, devoluciones, etc.
+
+Ofertas y promociones: Destaca las ofertas especiales, descuentos y promociones vigentes para atraer a los usuarios a realizar compras.
+Políticas de privacidad y seguridad: Asegura a los usuarios que su información personal y financiera se manejará de manera segura y que se respetarán sus derechos de privacidad.
+
+Búsqueda avanzada: Ofrece una búsqueda avanzada que permita a los usuarios afinar sus resultados aún más mediante opciones detalladas de filtro y ordenamiento.
+
+## 1-6 Resumen:
+

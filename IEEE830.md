@@ -6,14 +6,22 @@ amplia variedad de géneros.
 
 ## 1 - 1 Proposito: 
 Facilitar el acceso a la lectura: El propósito fundamental de una tienda de libros en línea es brindar a los lectores acceso fácil a una amplia variedad de títulos y géneros. Esto permite a las personas encontrar y comprar libros que les interesen sin tener que desplazarse físicamente a una librería.
+
 Ampliar la selección: Una tienda en línea puede tener más espacio virtual que una librería física, lo que permite ofrecer una gama más amplia de libros, incluyendo títulos más oscuros o menos conocidos que podrían no estar disponibles en tiendas locales.
+
 Comodidad: La compra en línea ofrece la comodidad de hacer pedidos en cualquier momento y desde cualquier lugar, lo que es especialmente beneficioso para aquellos con horarios ocupados o que no tienen acceso fácil a tiendas físicas.
+
 Facilitar la búsqueda y descubrimiento: Las plataformas en línea pueden proporcionar herramientas de búsqueda y recomendación que ayudan a los usuarios a descubrir nuevos libros basados en sus intereses y preferencias anteriores.
+
 Acceso a libros electrónicos: Si vendes libros electrónicos (eBooks), tu propósito podría ser ofrecer una forma conveniente para que las personas adquieran y lean libros en sus dispositivos electrónicos.
+
 Plataforma para autores independientes: Puedes dar oportunidades a autores independientes para que publiquen y venden sus libros en tu plataforma, brindándoles una mayor visibilidad.
+
 Promoción de la lectura: Al crear un entorno en línea en el que se discutan y recomienden libros, puedes fomentar la cultura de la lectura y crear una comunidad de lectores.
 Ofrecer contenido especializado: Si te especializas en ciertos géneros o tipos de libros, puedes atraer a un público específico que busca contenido en esas áreas.
+
 Servicio al cliente: Una página de ventas de libros en línea también puede brindar soporte al cliente, resolver problemas de pedido y proporcionar información sobre los productos.
+
 Internacionalización: Una tienda en línea puede llegar a audiencias globales, lo que te permite vender libros en todo el mundo y llegar a personas que de otro modo no tendrían acceso a ciertos títulos.
 
 ## 1 - 2 Alcance 

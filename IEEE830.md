@@ -197,23 +197,23 @@ Búsqueda de ofertas: Los compradores en línea a menudo buscan ofertas y descue
 Investigadores y académicos: Si ofreces libros académicos, de investigación o no ficción especializada, podrías atraer a usuarios que buscan material para fines educativos o de investigación.
 
 ## 2 - 3 Restricciones: 
-Derechos de autor y propiedad intelectual: Debes tener cuidado al vender libros digitales para asegurarte de tener los derechos adecuados para hacerlo. Si estás vendiendo libros escritos por otros, debes tener las licencias necesarias para vender y distribuir esos libros.
+Derechos de autor y propiedad intelectual: tener las licencias necesarias para vender y distribuir los libros que se vendan en esta pagina.
 
-Seguridad de la información: garantizar que los datos personales y financieros de tus clientes estén protegidos de posibles ataques cibernéticos. Esto implica implementar medidas de seguridad como cifrado SSL, protección contra ataques de hackers y almacenamiento seguro de información.
+Seguridad de la información: garantizar que los datos personales y financieros de los usuarios estén protegidos de posibles ataques cibernéticos. Esto implica implementar medidas de seguridad como cifrado SSL, protección contra ataques de hackers y almacenamiento seguro de información.
 
-Políticas de pagos y tarjetas de crédito: Si aceptas pagos con tarjetas de crédito, estarás sujeto a las políticas de las plataformas de pago (como PayPal, Stripe, etc.). Debes cumplir con sus reglas para evitar problemas con la aceptación de pagos.
+Políticas de pagos y tarjetas de crédito: aceptaremos pagos con tarjetas de crédito, estará sujeto a las políticas de las plataformas de pago (como PayPal, Stripe, etc.). 
 
-Contenido inapropiado: Debes asegurarte de que el contenido de tu página web cumpla con las normas éticas y legales. Evita vender o promocionar contenido ilegal, obsceno o violento.
+Contenido inapropiado: nos aseguraremos que el contenido de la página web cumpla con las normas éticas y legales. Para evitar vender o promocionar contenido ilegal, obsceno o violento.
 
-Publicidad y marketing: Si planeas utilizar publicidad en línea, como anuncios de Google AdWords o en redes sociales, debes seguir las políticas de esas plataformas. Algunas restricciones pueden aplicar a la forma en que promocionas tus libros y cómo presentas la información a los usuarios.
+Publicidad y marketing: seguiremos las políticas de las plataformas en las que promocionaremos. Algunas restricciones se pueden aplicar a la forma en que promocionaremos los libros y cómo presentaremos la información a los usuarios.
 
-Políticas de envío y devolución: Si vendes libros físicos, es importante establecer políticas claras sobre envío, devolución y reembolso. Esto ayuda a evitar malentendidos con los clientes y a construir una reputación sólida.
+Políticas de envío y devolución: estableceremos políticas claras sobre envío, devolución y reembolso. Esto ayudará a evitar malentendidos con los usuarios y a construir una reputación sólida.
 
-Edad de los compradores: Si vendes contenido para adultos o libros que puedan ser inapropiados para ciertas edades, deberás implementar medidas para verificar la edad de los compradores y asegurarte de que estás cumpliendo con las leyes de protección de menores.
+Edad de los compradores: implementaremos medidas para verificar la edad de los compradores y asegurarnos de que estamos cumpliendo con las leyes de protección de menores.
 
-Accesibilidad web: Algunas regiones exigen que los sitios web sean accesibles para personas con discapacidad. Debes considerar esto al diseñar y desarrollar tu sitio web.
+Accesibilidad web:  consideraremos al diseñar y desarrollar este sitio que sea accesibles para personas con discapacidad, como un lector de voz para personas con discapacidad visual. 
 
-Normativas de la industria del libro: Si tu página web está afiliada a alguna asociación o industria editorial, podría haber normativas específicas que debas seguir.
+Normativas de la industria del libro: estableceremos afiliaciones a asociaciones o industrias editoriales, para tener en cuenta las normativas específicas que necesitamos para mantener la página web. 
 
 
 

@@ -199,7 +199,7 @@ Investigadores y académicos: Si ofreces libros académicos, de investigación o
 ## 2 - 3 Restricciones: 
 Derechos de autor y propiedad intelectual: Debes tener cuidado al vender libros digitales para asegurarte de tener los derechos adecuados para hacerlo. Si estás vendiendo libros escritos por otros, debes tener las licencias necesarias para vender y distribuir esos libros.
 
-Seguridad de la información: Deben garantizar que los datos personales y financieros de tus clientes estén protegidos de posibles ataques cibernéticos. Esto implica implementar medidas de seguridad como cifrado SSL, protección contra ataques de hackers y almacenamiento seguro de información.
+Seguridad de la información: garantizar que los datos personales y financieros de tus clientes estén protegidos de posibles ataques cibernéticos. Esto implica implementar medidas de seguridad como cifrado SSL, protección contra ataques de hackers y almacenamiento seguro de información.
 
 Políticas de pagos y tarjetas de crédito: Si aceptas pagos con tarjetas de crédito, estarás sujeto a las políticas de las plataformas de pago (como PayPal, Stripe, etc.). Debes cumplir con sus reglas para evitar problemas con la aceptación de pagos.
 
@@ -211,7 +211,7 @@ Políticas de envío y devolución: Si vendes libros físicos, es importante est
 
 Edad de los compradores: Si vendes contenido para adultos o libros que puedan ser inapropiados para ciertas edades, deberás implementar medidas para verificar la edad de los compradores y asegurarte de que estás cumpliendo con las leyes de protección de menores.
 
-Accesibilidad web: Algunas regiones exigen que los sitios web sean accesibles para personas con discapacidades. Debes considerar esto al diseñar y desarrollar tu sitio web.
+Accesibilidad web: Algunas regiones exigen que los sitios web sean accesibles para personas con discapacidad. Debes considerar esto al diseñar y desarrollar tu sitio web.
 
 Normativas de la industria del libro: Si tu página web está afiliada a alguna asociación o industria editorial, podría haber normativas específicas que debas seguir.
 

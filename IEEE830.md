@@ -77,24 +77,33 @@ Información de contacto |Kakashigame4564@gmail.com
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+Nombre | Cristian Sasinka
+-- | --
+Rol | Agile Team
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
+Responsabilidad | front end
+Información de contacto | sasinkaa2011@gmail.com
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Nombre | Celeste Trujillo 
+-- | --
+Rol | Agile Team
+Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
+Responsabilidad | front end
+Información de contacto | celespam@yahoo.com.ar
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
 Nombre | Angel Villarreal 
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
-Información de contacto  @gmail.com
+Información de contacto | crangelvillarrealbarroso@gmail.com
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
-
-Nombre | Cristian 
--- | --
-Rol | Agile Team
-Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
-Responsabilidad | front end
-Información de contacto | @gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
-
 

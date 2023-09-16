@@ -172,5 +172,48 @@ Políticas de privacidad y seguridad: Asegura a los usuarios que su información
 
 Búsqueda avanzada: Ofrece una búsqueda avanzada que permita a los usuarios afinar sus resultados aún más mediante opciones detalladas de filtro y ordenamiento.
 
-## 1-6 Resumen:
+## 1-6 Resúmen:
+
+## 2 Descripcion general: 
+
+## 2- 1 Perspectiva del producto
+LIBROTEKA  será un producto diseñado para trabajar en entornos WEB, lo que permitirá su utilización de forma rápida y eficaz, además contará con las funciones que debe realizar el sistema, se pueden agrupar de la siguiente manera:
+
+· Administración de libros: debe permitir gestionar las divisiones y secciones, permitir gestionar libros, que son clasificados dentro de una sección. También debe permitir gestionar autores. Por último, debe permitir obtener un listado de los libros.
+
+· Administración de usuarios: debe permitir gestionar la creación y acceso hasta su egreso, así como también el correspondiente pago de libros. Debe tener disponible la funcionalidad de consultar sobre el stock de ejemplares y el acceso al pago del mismo de manera predeterminada.
+
+## 2- 2 Características de los usuarios
+Diversidad de intereses:  lectores interesados en novelas de fantasía y ciencia ficción hasta aquellos que prefieren libros de autoayuda, biografías, historia, romance y más.
+
+Edad variada: Dependiendo de la gama de libros que ofrezcas, tu público podría abarcar diferentes grupos de edad, desde jóvenes adultos hasta personas mayores. Puedes ajustar tu selección de libros para atender a diferentes grupos demográficos.
+
+Compradores en línea: Tus usuarios estarán dispuestos a comprar libros en línea, por lo que estarán familiarizados con las compras en línea y se sentirán cómodos con los procesos de pago y envío en línea.
+
+Interés en libros digitales: Si ofreces libros electrónicos (eBooks), atraerás a usuarios que están interesados en la lectura digital y la conveniencia de tener libros en sus dispositivos electrónicos.
+
+Búsqueda de ofertas: Los compradores en línea a menudo buscan ofertas y descuentos. Puedes atraer a usuarios que estén interesados en obtener libros a precios competitivos o en participar en promociones especiales.
+
+Investigadores y académicos: Si ofreces libros académicos, de investigación o no ficción especializada, podrías atraer a usuarios que buscan material para fines educativos o de investigación.
+
+## 2 - 3 Restricciones: 
+Derechos de autor y propiedad intelectual: Debes tener cuidado al vender libros digitales para asegurarte de tener los derechos adecuados para hacerlo. Si estás vendiendo libros escritos por otros, debes tener las licencias necesarias para vender y distribuir esos libros.
+
+Seguridad de la información: Deben garantizar que los datos personales y financieros de tus clientes estén protegidos de posibles ataques cibernéticos. Esto implica implementar medidas de seguridad como cifrado SSL, protección contra ataques de hackers y almacenamiento seguro de información.
+
+Políticas de pagos y tarjetas de crédito: Si aceptas pagos con tarjetas de crédito, estarás sujeto a las políticas de las plataformas de pago (como PayPal, Stripe, etc.). Debes cumplir con sus reglas para evitar problemas con la aceptación de pagos.
+
+Contenido inapropiado: Debes asegurarte de que el contenido de tu página web cumpla con las normas éticas y legales. Evita vender o promocionar contenido ilegal, obsceno o violento.
+
+Publicidad y marketing: Si planeas utilizar publicidad en línea, como anuncios de Google AdWords o en redes sociales, debes seguir las políticas de esas plataformas. Algunas restricciones pueden aplicar a la forma en que promocionas tus libros y cómo presentas la información a los usuarios.
+
+Políticas de envío y devolución: Si vendes libros físicos, es importante establecer políticas claras sobre envío, devolución y reembolso. Esto ayuda a evitar malentendidos con los clientes y a construir una reputación sólida.
+
+Edad de los compradores: Si vendes contenido para adultos o libros que puedan ser inapropiados para ciertas edades, deberás implementar medidas para verificar la edad de los compradores y asegurarte de que estás cumpliendo con las leyes de protección de menores.
+
+Accesibilidad web: Algunas regiones exigen que los sitios web sean accesibles para personas con discapacidades. Debes considerar esto al diseñar y desarrollar tu sitio web.
+
+Normativas de la industria del libro: Si tu página web está afiliada a alguna asociación o industria editorial, podría haber normativas específicas que debas seguir.
+
+
 

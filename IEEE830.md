@@ -13,6 +13,7 @@ Comodidad: La compra en línea ofrece la comodidad de hacer pedidos en cualquier
 
 Facilitar la búsqueda y descubrimiento: Las plataformas en línea pueden proporcionar herramientas de búsqueda y recomendación que ayudan a los usuarios a descubrir nuevos libros basados en sus intereses y preferencias anteriores.
 
+
 Acceso a libros electrónicos: Si vendes libros electrónicos (eBooks), tu propósito podría ser ofrecer una forma conveniente para que las personas adquieran y lean libros en sus dispositivos electrónicos.
 
 Plataforma para autores independientes: Puedes dar oportunidades a autores independientes para que publiquen y venden sus libros en tu plataforma, brindándoles una mayor visibilidad.
@@ -214,6 +215,68 @@ Edad de los compradores: implementaremos medidas para verificar la edad de los c
 Accesibilidad web:  consideraremos al diseñar y desarrollar este sitio que sea accesibles para personas con discapacidad, como un lector de voz para personas con discapacidad visual. 
 
 Normativas de la industria del libro: estableceremos afiliaciones a asociaciones o industrias editoriales, para tener en cuenta las normativas específicas que necesitamos para mantener la página web. 
+
+## 3 Requisitos específicos
+
+Product Backlog
+
+Registro y Autenticación:
+    Página de registro para nuevos usuarios.
+    Página de inicio de sesión para usuarios registrados
+
+Integración con proveedores de autenticación externos (Google, Facebook, etc.).
+
+Búsqueda y Exploración:
+    Barra de búsqueda visible en todas las páginas.
+Página de resultados de búsqueda con opciones de filtrado.
+Categorías y géneros para facilitar la exploración.
+
+Detalles del Libro:
+Página de detalles para cada libro con sinopsis, información del autor, reseñas y opciones de compra.
+Extractos de libros o vista previa para ciertos títulos.
+Funcionalidad de agregar libros a la lista de deseos.
+
+Carrito de Compras y Compra:
+Página de carrito de compras con lista de productos seleccionados.
+Opción para cambiar la cantidad de libros en el carrito.
+Proceso de compra seguro con opciones de envío y entrega.
+Confirmación de compra y resumen del pedido.
+
+Gestión de Usuario:
+Página de perfil de usuario con detalles de la cuenta y opciones de edición.
+Historial de compras y descargas para usuarios registrados.
+Opción para guardar y editar información de pago.
+
+Reseñas y Calificaciones:
+Funcionalidad para que los usuarios puedan dejar reseñas y calificaciones para los libros.
+Promedio de calificación visible en las páginas de detalles del libro.
+
+Recomendaciones y Personalización:
+Algoritmo de recomendación basado en historial de compra y preferencias de lectura.
+Sección de "Libros recomendados para ti" en la página de inicio.
+Atención al Cliente:
+
+Página de contacto con formulario y detalles de contacto.
+Chat en vivo para soporte en tiempo real.
+Página de Preguntas Frecuentes (FAQ) para resolver consultas comunes.
+
+Seguridad y Privacidad:
+Implementación de medidas de seguridad para proteger información personal y financiera.
+Página de política de privacidad y términos de uso.
+Promociones y Ofertas:
+Sección destacada en la página de inicio para mostrar ofertas y promociones.
+Página de "Ofertas del Mes" con descuentos especiales.
+
+Contenido Adicional:
+Blog con reseñas, artículos de interés y recomendaciones de lectura.
+Sección de "Autores Destacados" para resaltar trabajos específicos.
+
+Optimización de Rendimiento:
+Mejora de velocidad y tiempo de carga de la página.
+Optimización para dispositivos móviles y diferentes navegadores.
+
+
+
 
 
 

@@ -1,31 +1,38 @@
-## 1- Introducción: 
+#  1- Introducción: 
 En este proyecto, el objetivo es poder fomentar y desarrollar las habilidades y la experiencia de un desarrollador web, bajo el marco de metodología agiles - Scrum y además poder trabajar en como equipo en una web app responsive.
 
-Nuestro proyecto es una Librería online donde el usuario puede buscar, filtrar, encontrar y comprar los libros que desee o se le recomiende. Teniendo una 
-amplia variedad de géneros. 
+Nuestro proyecto es una Librería online donde el usuario puede buscar, filtrar, encontrar y comprar los libros que desee o mediante recomendación, teniendo la posibilidad de elegir entre una amplia variedad de géneros. 
+
+
+En este proyecto, nuestro objetivo es fomentar y desarrollar las habilidades y experiencia de un desarrollador web, siguiendo la metodología ágil Scrum, mientras trabajamos en equipo en una web app responsive. 
+
+Para lograrlo, estamos construyendo una Librería en línea que permitirá a los usuarios buscar, filtrar, encontrar y comprar libros de su elección, ya sea a través de búsquedas personalizadas o recomendaciones. 
+Este manual tiene como objetivo analizar y documentar las necesidades funcionales del sistema a desarrollar, identificando los requisitos y k las necesidades actuales de los usuarios. Estableceremos prioridades para garantizar que el sistema final se ajuste a las necesidades del usuario y cumpla con los estándares deseados.
 
 ## 1 - 1 Proposito: 
-Facilitar el acceso a la lectura: El propósito fundamental de una tienda de libros en línea es brindar a los lectores acceso fácil a una amplia variedad de títulos y géneros. Esto permite a las personas encontrar y comprar libros que les interesen sin tener que desplazarse físicamente a una librería.
+**Facilitar el acceso a la lectura:** Permitir que los usuarios accedan a una amplia variedad de títulos y géneros desde cualquier lugar, eliminando la necesidad de desplazarse físicamente a una librería.
 
-Ampliar la selección: Una tienda en línea puede tener más espacio virtual que una librería física, lo que permite ofrecer una gama más amplia de libros, incluyendo títulos más oscuros o menos conocidos que podrían no estar disponibles en tiendas locales.
+**Ampliar la selección:** Aprovechar el espacio virtual ilimitado para ofrecer una gama más amplia de libros, incluyendo títulos menos conocidos o difíciles de encontrar en tiendas locales, ampliando así las opciones de lectura.
 
-Comodidad: La compra en línea ofrece la comodidad de hacer pedidos en cualquier momento y desde cualquier lugar, lo que es especialmente beneficioso para aquellos con horarios ocupados o que no tienen acceso fácil a tiendas físicas.
+**Comodidad:** Ofrecer la ventaja de realizar pedidos en línea en cualquier momento y desde cualquier lugar, especialmente beneficioso para aquellos con horarios ocupados o acceso limitado a tiendas físicas.
 
-Facilitar la búsqueda y descubrimiento: Las plataformas en línea pueden proporcionar herramientas de búsqueda y recomendación que ayudan a los usuarios a descubrir nuevos libros basados en sus intereses y preferencias anteriores.
+**Facilitar la búsqueda y descubrimiento:** Proporcionar herramientas de búsqueda y recomendación en línea para ayudar a los usuarios a descubrir nuevos libros basados en sus intereses y preferencias anteriores.
 
+**Acceso a libros electrónicos:** Brindar una plataforma conveniente para adquirir y leer libros electrónicos en dispositivos electrónicos.
 
-Acceso a libros electrónicos: Si vendes libros electrónicos (eBooks), tu propósito podría ser ofrecer una forma conveniente para que las personas adquieran y lean libros en sus dispositivos electrónicos.
+**Plataforma para autores independientes:** Oportunidad para autores independientes de publicar y vender sus libros, ofreciendo una mayor visibilidad a sus obras.
 
-Plataforma para autores independientes: Puedes dar oportunidades a autores independientes para que publiquen y venden sus libros en tu plataforma, brindándoles una mayor visibilidad.
+**Promoción de la lectura:** Fomentar la cultura de la lectura y crear una comunidad de lectores a través de un entorno en línea donde se discuten y recomiendan libros.
 
-Promoción de la lectura: Al crear un entorno en línea en el que se discutan y recomienden libros, puedes fomentar la cultura de la lectura y crear una comunidad de lectores.
-Ofrecer contenido especializado: Si te especializas en ciertos géneros o tipos de libros, puedes atraer a un público específico que busca contenido en esas áreas.
+**Servicio al cliente:** Brindar soporte al cliente, resolver problemas de pedidos y proporcionar información sobre los productos para mejorar la experiencia de compra.
 
-Servicio al cliente: Una página de ventas de libros en línea también puede brindar soporte al cliente, resolver problemas de pedido y proporcionar información sobre los productos.
-
-Internacionalización: Una tienda en línea puede llegar a audiencias globales, lo que te permite vender libros en todo el mundo y llegar a personas que de otro modo no tendrían acceso a ciertos títulos.
+**Internacionalización:** Llegar a audiencias globales y vender libros en todo el mundo, proporcionando acceso a títulos que de otra manera serían inaccesibles para muchas personas.
 
 ## 1 - 2 Alcance 
+
+La aplicación "Libroteka" se desarrollará para satisfacer las necesidades de una librería en línea que busca brindar acceso a una amplia selección de libros en diversos géneros y autores, permitiendo a los usuarios buscar, comprar y recibir libros de manera eficiente.  
+
+
 Proporcionar a los usuarios una plataforma segura y accesible para buscar, comprar y recibir libros de diferentes géneros y autores, brindando una experiencia de compra satisfactoria y entregando los productos en tiempo y forma.
 Se realizaría a través de un proceso de registro, donde los usuarios crearán una cuenta proporcionando información personal como nombre, correo electrónico y contraseña, lo cual les permitiría acceder a todas las funcionalidades y realizar compras en nuestro sitio
  

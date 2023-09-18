@@ -20,8 +20,6 @@ Este manual tiene como objetivo analizar y documentar las necesidades funcionale
 
 **Acceso a libros electrónicos:** Brindar una plataforma conveniente para adquirir y leer libros electrónicos en dispositivos electrónicos.
 
-**Plataforma para autores independientes:** Oportunidad para autores independientes de publicar y vender sus libros, ofreciendo una mayor visibilidad a sus obras.
-
 **Promoción de la lectura:** Fomentar la cultura de la lectura y crear una comunidad de lectores a través de un entorno en línea donde se discuten y recomiendan libros.
 
 **Servicio al cliente:** Brindar soporte al cliente, resolver problemas de pedidos y proporcionar información sobre los productos para mejorar la experiencia de compra.
@@ -32,9 +30,11 @@ Este manual tiene como objetivo analizar y documentar las necesidades funcionale
 
 La aplicación "Libroteka" se desarrollará para satisfacer las necesidades de una librería en línea que busca brindar acceso a una amplia selección de libros en diversos géneros y autores, permitiendo a los usuarios buscar, comprar y recibir libros de manera eficiente.  
 
+Alcance de la Aplicación "Libroteka"
 
-Proporcionar a los usuarios una plataforma segura y accesible para buscar, comprar y recibir libros de diferentes géneros y autores, brindando una experiencia de compra satisfactoria y entregando los productos en tiempo y forma.
-Se realizaría a través de un proceso de registro, donde los usuarios crearán una cuenta proporcionando información personal como nombre, correo electrónico y contraseña, lo cual les permitiría acceder a todas las funcionalidades y realizar compras en nuestro sitio
+Asegurar una experiencia de usuario satisfactoria en la navegación, compra y recomendación de libros.
+Facilitar la gestión del catálogo de libros y la administración de cuentas de usuario.
+Mantener un sistema abierto y escalable que permita la expansión futura.
  
 ## 1 - 3 Personal Involucrado: 
 
@@ -44,97 +44,70 @@ Rol | Scrum Master
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales
 Responsabilidad | front end y back end
 Información de contacto | [jp.juansuarez@gmail.com](mailto:jp.juansuarez@gmail.com)
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-18614034-7fff-6d8b-8280-d307edb485a0"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-
-Nombre | Jorgelina Sap 
+Nombre | <strong>Jorgelina Sap</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
-Información de contacto |jorgenilanasapp@gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d8df5af5-7fff-2960-9ba1-ae9de64c3e95"><div dir="ltr" style="margin-left:0pt;" align="left">
+Información de contacto | jorgenilanasapp@gmail.com
 
-Nombre | Monica Valeria Zapata 
+Nombre | <strong>Monica Valeria Zapata</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
 Información de contacto | profemonicazapata@gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Nombre | Daniel Segal 
+Nombre | <strong>Daniel Segal</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales
 Responsabilidad | front end y back end
-Información de contacto |segalldaniel60@gmail.com
+Información de contacto | segalldaniel60@gmail.com
 
-Nombre | Leandro Santiago 
+Nombre | <strong>Leandro Santiago</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
-Información de contacto |leandro.s.cba@gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+Información de contacto | leandro.s.cba@gmail.com
 
-Nombre | Luciana Pucheta 
+Nombre | <strong>Luciana Pucheta</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
-Información de contacto |puchetaluchi@gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+Información de contacto | puchetaluchi@gmail.com
 
-Nombre | Axel Cardoso
+Nombre | <strong>Axel Cardoso</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
-Información de contacto |Kakashigame4564@gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+Información de contacto | Kakashigame4564@gmail.com
 
-Nombre | Cristian Sasinka
+Nombre | <strong>Cristian Sasinka</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
 Información de contacto | sasinkaa2011@gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Nombre | Celeste Trujillo 
+Nombre | <strong>Celeste Trujillo</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
 Información de contacto | celespam@yahoo.com.ar
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Nombre | Angel Villarreal 
+Nombre | <strong>Angel Villarreal</strong>
 -- | --
 Rol | Agile Team
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales 
 Responsabilidad | front end
 Información de contacto | crangelvillarrealbarroso@gmail.com
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-b5c98bed-7fff-e031-e2f9-fff9d73754e8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
 
 ## 1 - 4 Definiciones, acrónimos y abreviaturas
 - ISBN: International Standard Book Number (Número Internacional Normalizado del Libro)
@@ -163,7 +136,9 @@ Reseñas y calificaciones: Incluye reseñas y calificaciones de usuarios para ca
 
 Recomendaciones personalizadas: Utiliza algoritmos de recomendación para sugerir libros similares basados en las compras anteriores del usuario y en sus preferencias de lectura.
 
-Páginas de detalles del libro: Cada libro debe tener su propia página de detalles que incluya sinopsis, extractos, información sobre el autor, datos de publicación, formato disponible, precio, etc.
+Páginas de detalles del libro: Cada libro debe tener su propia página de detalles que incluya sinopsis, extractos, información sobre el autor, datos de publicación, formato dispon**Plataforma para autores independientes:** Oportunidad para autores independientes de publicar y vender sus libros, ofreciendo una mayor visibilidad a sus obras.
+
+ible, precio, etc.
 
 Carrito de compras: Permite a los usuarios agregar libros a un carrito de compras virtual y gestionar sus compras antes de finalizar el proceso de pago.
 
@@ -173,7 +148,8 @@ Opciones de envío y entrega: Proporciona opciones claras sobre los métodos de 
 
 Atención al cliente: Incluye información de contacto, como un formulario de contacto o chat en vivo, para que los usuarios puedan hacer preguntas o resolver problemas relacionados con su experiencia de compra.
 
-Preguntas frecuentes (FAQ): Ofrece una sección de preguntas frecuentes donde los usuarios pueden encontrar respuestas a consultas comunes sobre el proceso de compra, envío, devoluciones, etc.
+Preguntas frecuentes (FAQ): Ofrece una sección de preguntas frecuentes donde los usuarios pueden encontrar respuestas a consultas comunes sobre el Desarrollar una aplicación web de calidad que cumpla con los estándares de seguridad y rendimiento.
+proceso de compra, envío, devoluciones, etc.
 
 Ofertas y promociones: Destaca las ofertas especiales, descuentos y promociones vigentes para atraer a los usuarios a realizar compras.
 Políticas de privacidad y seguridad: Asegura a los usuarios que su información personal y financiera se manejará de manera segura y que se respetarán sus derechos de privacidad.

@@ -43,7 +43,7 @@ Nombre | Juan P Suarez
 Rol | Scrum Master
 Categoría Profesional | Estudiante de Desarrollo Web y Aplicaciones Digitales
 Responsabilidad | front end y back end
-Información de contacto | [jp.juansuarez@gmail.com](mailto:jp.juansuarez@gmail.com)
+Información de contacto | [juanpa09y@gmail.com](mailto:juanpa09y@gmail.com)
 
 Nombre | <strong>Jorgelina Sap</strong>
 -- | --

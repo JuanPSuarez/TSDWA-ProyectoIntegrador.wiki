@@ -14,5 +14,9 @@
 
 #HU-006-001 - Validación de Correo Electrónico
 
+#HU-007-001 - Recuperación de Contraseña 
 
+#HU-008-001 - Catálogo por categorías (html)
+#HU-008-002 - Catálogo por categorías (galería)
+#HU-008-003 - Catálogo por categorías (navbar footer)
 

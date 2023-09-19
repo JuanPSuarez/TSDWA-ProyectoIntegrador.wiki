@@ -6,3 +6,6 @@
 
 #HU-002-001 Accesibilidad
 
+#HU-003-001 Ofertas exclusivas
+
+#HU-004-001 Búsqueda personalizada 

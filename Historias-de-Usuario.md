@@ -47,3 +47,20 @@ Los usuarios podrán hacer clic en un libro para obtener más información detal
 Los usuarios tendrán la capacidad de agregar libros a su lista de deseos o carrito de compras desde esta pantalla.
 La página permitirá una navegación fácil y rápida a través del catálogo, asegurando que los usuarios puedan encontrar libros de su interés de manera eficiente.
 
+##HU-010 Visualización detallada de cada libro
+El sistema cargará una página o pantalla que mostrará información detallada sobre el libro seleccionado.
+Los detalles del libro incluirán el título, autor, género, portada, sinopsis, precio, editorial, año de publicación y cualquier otra información relevante.
+Los usuarios podrán ver reseñas y calificaciones de otros compradores si están disponibles.
+Se proporcionarán opciones para agregar el libro a la lista de deseos o al carrito de compras desde esta pantalla.
+Los usuarios podrán ver opciones de formatos disponibles (por ejemplo, versión impresa, eBook) y seleccionar su preferencia si es aplicable.
+La página permitirá una navegación fácil para regresar a la lista de resultados de búsqueda o continuar explorando otros libros.
+Si el usuario decide realizar la compra, se proporcionarán instrucciones claras para completar la transacción.
+
+###HU-011-001 Agregar libro al carrito de compras 
+El libro seleccionado se agrega al carrito de compras del usuario.
+El sistema muestra una confirmación visual de que el libro se ha agregado al carrito.
+El usuario puede ver una notificación o un indicador en la interfaz que muestra la cantidad de libros en su carrito.
+Los usuarios pueden seguir navegando por la aplicación y agregar más libros al carrito si lo desean.
+Se proporciona un acceso fácil y claro al carrito de compras para que los usuarios puedan ver su contenido en cualquier momento.
+Los usuarios pueden acceder al carrito de compras desde cualquier parte de la aplicación.
+Cuando los usuarios decidan finalizar su compra, podrán acceder al carrito, revisar los libros seleccionados y proceder al proceso de pago.

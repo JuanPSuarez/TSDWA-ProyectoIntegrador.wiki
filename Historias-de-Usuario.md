@@ -38,7 +38,7 @@ Una vez verificada la identidad del usuario, se le permitirá crear una nueva co
 Después de que el usuario establezca su nueva contraseña, se le redirigirá a la pantalla de inicio de sesión, donde podrá acceder a su cuenta con su nueva contraseña.
 El sistema deberá mostrar un mensaje de confirmación indicando que la contraseña se ha recuperado con éxito.
 
-##HU-008 Catálogo por categorías
+###HU-008 Catálogo por categorías
 El sistema cargará una página o pantalla que muestre una lista de todos los libros disponibles en la aplicación.
 Los libros se presentarán de manera organizada, posiblemente paginados o con opciones de desplazamiento, para permitir una exploración efectiva.
 Cada libro se mostrará con detalles como el título, autor, género, portada y una breve descripción.
@@ -47,7 +47,7 @@ Los usuarios podrán hacer clic en un libro para obtener más información detal
 Los usuarios tendrán la capacidad de agregar libros a su lista de deseos o carrito de compras desde esta pantalla.
 La página permitirá una navegación fácil y rápida a través del catálogo, asegurando que los usuarios puedan encontrar libros de su interés de manera eficiente.
 
-##HU-010 Visualización detallada de cada libro
+###HU-010 Página de cada libro
 El sistema cargará una página o pantalla que mostrará información detallada sobre el libro seleccionado.
 Los detalles del libro incluirán el título, autor, género, portada, sinopsis, precio, editorial, año de publicación y cualquier otra información relevante.
 Los usuarios podrán ver reseñas y calificaciones de otros compradores si están disponibles.
@@ -56,7 +56,7 @@ Los usuarios podrán ver opciones de formatos disponibles (por ejemplo, versión
 La página permitirá una navegación fácil para regresar a la lista de resultados de búsqueda o continuar explorando otros libros.
 Si el usuario decide realizar la compra, se proporcionarán instrucciones claras para completar la transacción.
 
-###HU-011-001 Agregar libro al carrito de compras 
+###HU-011Carrito de compras 
 El libro seleccionado se agrega al carrito de compras del usuario.
 El sistema muestra una confirmación visual de que el libro se ha agregado al carrito.
 El usuario puede ver una notificación o un indicador en la interfaz que muestra la cantidad de libros en su carrito.
@@ -64,3 +64,52 @@ Los usuarios pueden seguir navegando por la aplicación y agregar más libros al
 Se proporciona un acceso fácil y claro al carrito de compras para que los usuarios puedan ver su contenido en cualquier momento.
 Los usuarios pueden acceder al carrito de compras desde cualquier parte de la aplicación.
 Cuando los usuarios decidan finalizar su compra, podrán acceder al carrito, revisar los libros seleccionados y proceder al proceso de pago.
+
+###HU-012 Sección de ayuda
+
+La aplicación muestra una sección de ayuda que contiene información útil, preguntas frecuentes, tutoriales o enlaces a recursos de soporte.
+Los usuarios pueden navegar por la sección de ayuda de manera intuitiva y encontrar respuestas a sus preguntas.
+La sección de ayuda debe ser fácil de buscar y navegar, con una interfaz de usuario amigable.
+Si los usuarios tienen preguntas específicas, deben poder buscar contenido en la sección de ayuda utilizando una función de búsqueda.
+Los usuarios pueden regresar a la pantalla o página anterior de la aplicación desde la sección de ayuda.
+Si la sección de ayuda se encuentra en línea (por ejemplo, en un sitio web), los usuarios pueden acceder a ella a través de un enlace directo en la aplicación.
+El acceso a la sección de ayuda es consistente y está disponible en todas las partes de la aplicación donde los usuarios puedan necesitar asistencia.
+
+###HU-013 Reseñas y puntuación del libro
+
+La aplicación permite al usuario redactar una reseña detallada del libro, que puede incluir comentarios, críticas y opiniones personales.
+El usuario puede calificar el libro otorgándole una puntuación numérica (por ejemplo, de 1 a 5 estrellas).
+El usuario tiene la opción de publicar la reseña y la puntuación o guardarla como borrador para editarla más tarde.
+Las reseñas y puntuaciones publicadas aparecen en la página del libro correspondiente.
+Los usuarios pueden ver las reseñas y puntuaciones de otros usuarios en la página del libro.
+Las reseñas y puntuaciones se muestran en orden cronológico, con las más recientes en la parte superior.
+Los usuarios pueden dar clic en las reseñas para leerlas en detalle.
+La aplicación realiza un seguimiento de la cantidad total de reseñas y la puntuación promedio del libro.
+Si un usuario no ha iniciado sesión, se le solicita hacerlo antes de escribir una reseña o dar una puntuación.
+
+###HU-014 Pagar el carrito de compra
+
+El sistema muestra al usuario un resumen detallado de los libros que están en su carrito de compra, incluyendo el título, autor y precio de cada libro.
+El usuario tiene la opción de modificar la cantidad de ejemplares de cada libro o eliminar libros del carrito.
+El sistema muestra el costo total de la compra, incluyendo el subtotal, impuestos y gastos de envío si corresponde.
+El usuario puede seleccionar el método de pago que prefiere, como tarjeta de crédito, transferencia bancaria, o cualquier otro método disponible.
+El sistema solicita al usuario ingresar los datos necesarios para completar la transacción, como información de tarjeta de crédito o detalles de facturación.
+El usuario tiene la opción de guardar su información de pago para futuras compras.
+Una vez que el usuario confirma la compra, el sistema procesa el pago de manera segura y muestra una confirmación de la transacción.
+El usuario recibe un correo electrónico de confirmación de la compra con los detalles de los libros adquiridos y el comprobante de pago.
+Los libros comprados se eliminan automáticamente del carrito de compra del usuario.
+Los libros comprados quedan disponibles en la cuenta del usuario para su lectura o descarga, según el formato de los libros (físico o digital).
+
+
+###HU-016 Historial de compra
+El sistema muestra una lista de todas las compras previas del usuario, organizadas cronológicamente desde la más reciente hasta la más antigua.
+Para cada compra en la lista, se muestran detalles como la fecha de la compra, el número de pedido o factura, la lista de libros adquiridos con sus títulos, autores y precios individuales, y el costo total de la compra.
+El usuario tiene la opción de hacer clic en cada compra para obtener más detalles, como información de envío y opciones de pago utilizadas.
+El sistema permite al usuario buscar compras específicas por fecha, número de pedido o título de libro.
+Los libros adquiridos en cada compra previa se vinculan a la biblioteca del usuario para su acceso futuro.
+El historial de compra es accesible en cualquier momento y desde cualquier dispositivo con la misma cuenta de usuario.
+El sistema garantiza la seguridad de la información de compra y protege los datos personales del usuario.
+
+
+
+

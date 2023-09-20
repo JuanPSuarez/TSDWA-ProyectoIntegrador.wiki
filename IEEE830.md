@@ -136,9 +136,7 @@ Reseñas y calificaciones: Incluye reseñas y calificaciones de usuarios para ca
 
 Recomendaciones personalizadas: Utiliza algoritmos de recomendación para sugerir libros similares basados en las compras anteriores del usuario y en sus preferencias de lectura.
 
-Páginas de detalles del libro: Cada libro debe tener su propia página de detalles que incluya sinopsis, extractos, información sobre el autor, datos de publicación, formato dispon**Plataforma para autores independientes:** Oportunidad para autores independientes de publicar y vender sus libros, ofreciendo una mayor visibilidad a sus obras.
-
-ible, precio, etc.
+Páginas de detalles del libro: Cada libro debe tener su propia página de detalles que incluya sinopsis, extractos, información sobre el autor, datos de publicación, formato disponible, precio, etc.
 
 Carrito de compras: Permite a los usuarios agregar libros a un carrito de compras virtual y gestionar sus compras antes de finalizar el proceso de pago.
 

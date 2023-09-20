@@ -49,7 +49,19 @@
 
 ## HU-012 
 
-##HU-012-001 Sección de ayuda
+#HU-012-001 Sección de ayuda
 
 ## HU-013 
+
+#HU-013-001 Reseñas y puntuación del libro
+
+## HU-014 
+
+#HU-014-001 Pagar el carrito de compra
+
+## HU-016 
+
+#HU-016-001 Historial de compra
+
+
 

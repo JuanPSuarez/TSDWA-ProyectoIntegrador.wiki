@@ -76,4 +76,10 @@
 
 ## HU-019
 
-#HU-018-001 Sobre Nosotros (html)
+#HU-019-001 Contacto (html)
+#HU-019-002 Contacto (footer navbar)
+#HU-019-003 Contacto (formulario)
+
+## HU-020
+
+#HU-020-001 Menú de navegación

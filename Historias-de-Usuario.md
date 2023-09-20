@@ -102,6 +102,7 @@ Los libros comprados quedan disponibles en la cuenta del usuario para su lectura
 
 
 ###HU-016 Historial de compra
+
 El sistema muestra una lista de todas las compras previas del usuario, organizadas cronológicamente desde la más reciente hasta la más antigua.
 Para cada compra en la lista, se muestran detalles como la fecha de la compra, el número de pedido o factura, la lista de libros adquiridos con sus títulos, autores y precios individuales, y el costo total de la compra.
 El usuario tiene la opción de hacer clic en cada compra para obtener más detalles, como información de envío y opciones de pago utilizadas.
@@ -109,6 +110,29 @@ El sistema permite al usuario buscar compras específicas por fecha, número de 
 Los libros adquiridos en cada compra previa se vinculan a la biblioteca del usuario para su acceso futuro.
 El historial de compra es accesible en cualquier momento y desde cualquier dispositivo con la misma cuenta de usuario.
 El sistema garantiza la seguridad de la información de compra y protege los datos personales del usuario.
+
+###HU-017 Notificaciones por email 
+
+El sistema muestra una página de configuración de notificaciones por correo electrónico donde el usuario puede habilitar o deshabilitar diferentes tipos de notificaciones, como notificaciones de estado de pedido, promociones y actualizaciones del sitio.
+El usuario puede seleccionar la frecuencia de las notificaciones (por ejemplo, diarias, semanales o en tiempo real) según su preferencia.
+Para las notificaciones de estado de pedido, el usuario puede optar por recibir actualizaciones sobre el procesamiento, envío y entrega de sus pedidos.
+Las notificaciones de promociones incluirán ofertas especiales, descuentos y novedades de libros que puedan interesar al usuario.
+Las notificaciones de actualizaciones del sitio informarán al usuario sobre nuevas características, cambios en la plataforma y eventos relevantes.
+El usuario puede guardar sus preferencias de notificación y actualizarlas en cualquier momento.
+Las notificaciones se envían al correo electrónico registrado en la cuenta del usuario y cumplen con las regulaciones de privacidad y protección de datos.
+El usuario recibe una confirmación por correo electrónico después de cambiar sus preferencias de notificación.
+
+###HU-018 Sobre Nosotros 
+
+El usuario es redirigido redirige a la pagina "Sobre Nosotros" para poder ver quien esta detras de la pagina Libroteka
+
+###HU-019 Contacto
+
+El usuario es redirigido redirige a la pagina "Contacto" para poder contactarme con los dueños de la pagina
+
+
+###HU-020 Menú de navegación
+
 
 
 

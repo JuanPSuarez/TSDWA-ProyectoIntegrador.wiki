@@ -17,6 +17,8 @@
 
 ## HU-004
 
+
+
 #HU-004-001 Búsqueda personalizada 
 
 ## HU-005
@@ -63,5 +65,15 @@
 
 #HU-016-001 Historial de compra
 
+## HU-017
+ 
+#HU-017-001 Notificaciones por email
 
+## HU-018
 
+#HU-018-001 Sobre Nosotros (html)
+#HU-018-002 Sobre Nosotros (estilo)
+
+## HU-019
+
+#HU-018-001 Sobre Nosotros (html)
